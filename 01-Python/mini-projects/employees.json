@@ -1,0 +1,24 @@
+[
+    {
+        "name": "Mahalakshmi",
+        "company": "Cognizant",
+        "role": "Team Lead",
+        "experience": 12,
+        "skills": [
+            "Python",
+            "Java",
+            ".NET"
+        ]
+    },
+    {
+        "name": "Sundar",
+        "company": "Wellsfargo",
+        "role": "Principle Engineer",
+        "experience": 25,
+        "skills": [
+            "AI",
+            "Python",
+            "Java"
+        ]
+    }
+]
